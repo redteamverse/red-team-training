@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enterprise Red Team Training &amp; Certifications | Altered Security</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              red: '#e11d2e',
+              hover: '#be1222',
+              soft: '#fff1f2',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    @keyframes logoScroll {
+      0% {
+        transform: translate3d(0, 0, 0);
+      }
+      100% {
+        transform: translate3d(-50%, 0, 0);
+      }
+    }
+
+    .logo-track {
+      animation: logoScroll 28s linear infinite;
+      will-change: transform;
+    }
+
+    .logo-marquee:hover .logo-track {
+      animation-play-state: paused;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .logo-track {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-rose-100 selection:text-brand-red">
+
+
+
+  <!-- Hero (Pure White Theme) -->
+  <section id="hero" class="relative overflow-hidden border-b border-slate-200 bg-white py-16 text-slate-900 sm:py-20">
+    <div
+      aria-hidden="true"
+      class="pointer-events-none absolute -top-28 right-[-10%] h-[420px] w-[420px] rounded-full bg-rose-500/[0.06] blur-3xl"
+    ></div>
+
+    <div class="relative mx-auto w-[min(1180px,92%)]">
+      <div class="mb-12 max-w-[820px]">
+        <h1 class="mb-4 text-[clamp(2.2rem,4.4vw,3.45rem)] font-extrabold leading-[1.08] tracking-[-0.035em] text-slate-900">
+          Enterprise <span class="text-brand-red">Red Team</span> Training
+        </h1>
+
+        <p class="mb-4 max-w-[700px] text-[1.08rem] leading-relaxed text-slate-600">
+          Train your team to advance their real-world Red Team skills. Our training combines:
+        </p>
+
+        <ul class="mb-8 grid max-w-[700px] grid-cols-1 gap-x-6 gap-y-2.5 text-[0.98rem] font-medium text-slate-700 sm:grid-cols-2">
+          <li class="flex items-center gap-2.5">
+            <span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-brand-soft text-xs font-extrabold text-brand-red">✓</span>
+            <span>Technical concepts</span>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-brand-soft text-xs font-extrabold text-brand-red">✓</span>
+            <span>Videos and text-based learning aids</span>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-brand-soft text-xs font-extrabold text-brand-red">✓</span>
+            <span>Live demonstrations</span>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-brand-soft text-xs font-extrabold text-brand-red">✓</span>
+            <span>Industry-recognized certifications</span>
+          </li>
+          <li class="flex items-center gap-2.5 sm:col-span-2">
+            <span class="grid h-5 w-5 shrink-0 place-items-center rounded-full bg-brand-soft text-xs font-extrabold text-brand-red">✓</span>
+            <span>Enterprise-like hands-on labs</span>
+          </li>
+        </ul>
+
+        <div class="flex flex-wrap items-center gap-3.5">
+          <button
+            type="button" onclick="selectPlanAndScroll('Business Subscription')"
+            class="inline-flex cursor-pointer items-center justify-center gap-2 rounded-[10px] bg-brand-red px-6 py-3.5 text-[0.95rem] font-bold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-brand-hover hover:shadow-md focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-red"
+          >
+            Book a Demo
+          </button>
+          <a
+            href="#plans"
+            class="inline-flex items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-slate-200 bg-white px-6 py-3.5 text-[0.95rem] font-bold text-slate-900 transition hover:border-slate-900 hover:bg-[#f4f6fa] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-900"
+          >
+            View Plans
+          </a>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="group flex flex-col items-center justify-center gap-3.5 rounded-[14px] border border-slate-200 bg-white px-5 py-7 text-center shadow-[0_4px_14px_rgba(15,23,42,0.04)] transition duration-200 hover:-translate-y-1 hover:border-rose-200 hover:shadow-[0_12px_24px_rgba(225,29,46,0.08)]">
+          <div class="grid h-12 w-12 place-items-center rounded-xl border border-rose-200 bg-brand-soft text-brand-red transition group-hover:bg-brand-red group-hover:text-white" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+              <path d="M8 21h8M12 17v4"></path>
+            </svg>
+          </div>
+          <h3 class="text-[0.95rem] font-bold leading-snug text-slate-900">On-Demand Courses</h3>
+        </div>
+
+        <div class="group flex flex-col items-center justify-center gap-3.5 rounded-[14px] border border-slate-200 bg-white px-5 py-7 text-center shadow-[0_4px_14px_rgba(15,23,42,0.04)] transition duration-200 hover:-translate-y-1 hover:border-rose-200 hover:shadow-[0_12px_24px_rgba(225,29,46,0.08)]">
+          <div class="grid h-12 w-12 place-items-center rounded-xl border border-rose-200 bg-brand-soft text-brand-red transition group-hover:bg-brand-red group-hover:text-white" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 3v18h18"></path>
+              <path d="m7 14 4-4 3 3 6-6"></path>
+              <path d="M17 7h3v3"></path>
+            </svg>
+          </div>
+          <h3 class="text-[0.95rem] font-bold leading-snug text-slate-900">Enterprise Dashboard</h3>
+        </div>
+
+        <div class="group flex flex-col items-center justify-center gap-3.5 rounded-[14px] border border-slate-200 bg-white px-5 py-7 text-center shadow-[0_4px_14px_rgba(15,23,42,0.04)] transition duration-200 hover:-translate-y-1 hover:border-rose-200 hover:shadow-[0_12px_24px_rgba(225,29,46,0.08)]">
+          <div class="grid h-12 w-12 place-items-center rounded-xl border border-rose-200 bg-brand-soft text-brand-red transition group-hover:bg-brand-red group-hover:text-white" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="5" r="2"></circle>
+              <circle cx="5" cy="19" r="2"></circle>
+              <circle cx="19" cy="19" r="2"></circle>
+              <path d="M12 7v5m0 0-5.3 5.3M12 12l5.3 5.3"></path>
+            </svg>
+          </div>
+          <h3 class="max-w-[240px] text-[0.95rem] font-bold leading-snug text-slate-900">Active Directory Security, Azure Cloud &amp; AI Red Team</h3>
+        </div>
+
+        <div class="group flex flex-col items-center justify-center gap-3.5 rounded-[14px] border border-slate-200 bg-white px-5 py-7 text-center shadow-[0_4px_14px_rgba(15,23,42,0.04)] transition duration-200 hover:-translate-y-1 hover:border-rose-200 hover:shadow-[0_12px_24px_rgba(225,29,46,0.08)]">
+          <div class="grid h-12 w-12 place-items-center rounded-xl border border-rose-200 bg-brand-soft text-brand-red transition group-hover:bg-brand-red group-hover:text-white" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l7 4v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V7l7-4z"></path>
+            </svg>
+          </div>
+          <h3 class="text-[0.95rem] font-bold leading-snug text-slate-900">Hands-On Exercises</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trusted Organizations Logo Slider -->
+  <section id="logo-slider" class="border-b border-slate-200 bg-[#f4f6fa] py-14">
+    <div class="mx-auto w-[min(1180px,92%)]">
+      <div class="mx-auto mb-8 max-w-[680px] text-center">
+        <h2 class="text-[clamp(1.75rem,3vw,2.4rem)] font-extrabold tracking-[-0.025em]">
+          Trusted by Organizations Worldwide
+        </h2>
+      </div>
+
+      <div class="logo-marquee relative overflow-hidden rounded-[14px] border border-slate-200 bg-white py-6 shadow-[0_4px_14px_rgba(15,23,42,0.04)]">
+        <div class="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-white to-transparent"></div>
+        <div class="pointer-events-none absolute inset-y-0 right-0 z-10 w-12 bg-gradient-to-l from-white to-transparent"></div>
+
+        <div class="logo-track flex w-max items-center">
+          <div class="flex shrink-0 items-center gap-12 px-6">
+            <img
+              src="https://static.wixstatic.com/media/16cdd7_3e188d32a7fc44fa959b5f555fb0ceea~mv2.avif"
+              alt="Partner organization logo"
+              class="h-11 w-auto max-w-[160px] shrink-0 object-contain opacity-95 transition hover:opacity-100"
+              loading="lazy"
+            />
+            <img
+              src="https://static.wixstatic.com/media/470c31_f0d7f2f030b54a7ead4b4ba7ceba80c5~mv2.png/v1/fill/w_111,h_44,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ibm.png"
+              alt="IBM"
+              class="h-10 w-auto max-w-[140px] shrink-0 object-contain opacity-95 transition hover:opacity-100"
+              loading="lazy"
+            />
+            <img
+              src="https://static.wixstatic.com/media/470c31_67cc2347cc9b4832b9be3469f92ae23a~mv2.png/v1/fill/w_85,h_85,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ey.png"
+              alt="EY"
+              class="h-12 w-auto max-w-[120px] shrink-0 object-contain opacity-95 transition hover:opacity-100"
+              loading="lazy"
+            />
+            <img
+              src="https://static.wixstatic.com/media/470c31_d3209451b43a496da4ca26f313bf7bff~mv2.png/v1/fill/w_178,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/sis.png"
+              alt="SIS"
+              class="h-11 w-auto max-w-[180px] shrink-0 object-contain opacity-95 transition hover:opacity-100"
+              loading="lazy"
+            />
+            <img
+              src="https://static.wixstatic.com/media/470c31_a8f72ea2af084571b3646b13855f3ba0~mv2.png/v1/fill/w_162,h_29,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/sony.png"
+              alt="Sony"
+              class="h-8 w-auto max-w-[165px] shrink-0 object-contain opacity-95 transition hover:opacity-100"
+              loading="lazy"
+            />
+            <img
+              src="https://static.wixstatic.com/media/470c31_ae72250f92fb4c2c9a07abc303b4d918~mv2.png/v1/fill/w_85,h_85,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/doj.png"
+              alt="DOJ"
+              class="h-12 w-auto max-w-[120px] shrink-0 object-contain opacity-95 transition hover:opacity-100"
+              loading="lazy"
+            />
+            <img
+              src="https://static.wixstatic.com/media/470c31_148761ce805742c3b328d8be54d8824b~mv2.png/v1/fill/w_85,h_85,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/nsa.png"
+              alt="NSA"
+              class="h-12 w-auto max-w-[120px] shrink-0 object-contain opacity-95 transition hover:opacity-100"
+              loading="lazy"
+            />
+          </div>
+
+          <div class="flex shrink-0 items-center gap-12 px-6" aria-hidden="true">
+            <img
+              src="https://static.wixstatic.com/media/470c31_7f6c0226216b495daae6a9b2719ad703~mv2.png/v1/fill/w_85,h_85,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/american%20express.png"
+              alt=""
+              class="h-11 w-auto max-w-[160px] shrink-0 object-contain opacity-95"
+              loading="lazy"
+            />
+            <img
+              src="https://static.wixstatic.com/media/470c31_67cc2347cc9b4832b9be3469f92ae23a~mv2.png/v1/fill/w_85,h_85,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/ey.png"
+              alt=""
+              class="h-12 w-auto max-w-[120px] shrink-0 object-contain opacity-95"
+              loading="lazy"
+            />
+            <img
+              src="https://static.wixstatic.com/media/470c31_d3209451b43a496da4ca26f313bf7bff~mv2.png/v1/fill/w_178,h_50,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/sis.png"
+              alt=""
+              class="h-11 w-auto max-w-[180px] shrink-0 object-contain opacity-95"
+              loading="lazy"
+            />
+            <img
+              src="https://static.wixstatic.com/media/470c31_a8f72ea2af084571b3646b13855f3ba0~mv2.png/v1/fill/w_162,h_29,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/sony.png"
+              alt=""
+              class="h-8 w-auto max-w-[165px] shrink-0 object-contain opacity-95"
+              loading="lazy"
+            />
+            <img
+              src="https://static.wixstatic.com/media/470c31_ae72250f92fb4c2c9a07abc303b4d918~mv2.png/v1/fill/w_85,h_85,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/doj.png"
+              alt=""
+              class="h-12 w-auto max-w-[120px] shrink-0 object-contain opacity-95"
+              loading="lazy"
+            />
+            <img
+              src="https://static.wixstatic.com/media/470c31_148761ce805742c3b328d8be54d8824b~mv2.png/v1/fill/w_85,h_85,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/nsa.png"
+              alt=""
+              class="h-12 w-auto max-w-[120px] shrink-0 object-contain opacity-95"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Business & Enterprise Plans -->
+  <section id="plans" class="py-[76px]">
+    <div class="mx-auto w-[min(1180px,92%)]">
+      <div class="mx-auto mb-11 max-w-[680px] text-center">
+        <h2 class="mb-2.5 text-[clamp(1.75rem,3vw,2.4rem)] font-extrabold tracking-[-0.025em]">Plans &amp; Pricing</h2>
+        <p class="text-slate-600">An annual subscription exclusively for enterprise team training</p>
+      </div>
+
+      <div class="grid grid-cols-1 items-stretch gap-7 lg:grid-cols-2">
+        <!-- Business Plan -->
+        <article class="relative flex flex-col rounded-[20px] border-[1.5px] border-slate-200 bg-white p-8 shadow-[0_4px_14px_rgba(15,23,42,0.05)]">
+          <h3 class="mb-2.5 text-[1.35rem] font-extrabold">Business Subscription</h3>
+          <div class="mb-2.5 flex flex-wrap items-baseline gap-2.5">
+            <span class="text-[1.25rem] font-semibold text-slate-400 line-through" aria-label="Regular price">$2,285</span>
+            <span class="text-[2.5rem] font-extrabold tracking-[-0.03em] text-slate-900">$1,599</span>
+            <span class="text-[0.95rem] font-semibold text-slate-600">/ seat / year</span>
+          </div>
+          <div class="mb-4 inline-block w-fit rounded-full border border-rose-200 bg-brand-soft px-3 py-1.5 text-[0.82rem] font-bold text-brand-red">
+            30% savings in comparison to buying courses individually
+          </div>
+          <p class="mb-3.5 text-[0.9rem] font-semibold text-slate-600">Minimum purchase: 10 seats</p>
+
+          <ul class="mb-6 grid gap-2.5 text-[0.93rem]">
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Access to any 5 courses from the full catalogue</span></li>
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Courses with 30 days of hands-on lab access</span></li>
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Certification exam attempts</span></li>
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Life time access to the course material (including updates)</span></li>
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Track team progress, validate credentials &amp; certifications</span></li>
+          </ul>
+
+          <div class="mb-6 rounded-[8px] bg-[#f4f6fa] p-3.5">
+            <h4 class="mb-2.5 text-[0.82rem] font-bold uppercase tracking-[0.05em] text-slate-600">Available Courses</h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">ACPT</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CRTP</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CESP-ADCS</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CRTE</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CRTM</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CETP</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CARTP</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CARTE</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CAIRTP</span>
+            </div>
+          </div>
+
+          <div class="mt-auto flex flex-col gap-3 sm:flex-row">
+            <button
+              type="button" onclick="selectPlanAndScroll('Business Subscription')"
+              class="flex-1 cursor-pointer rounded-[10px] bg-brand-red px-5 py-3 text-[0.95rem] font-bold text-white transition hover:-translate-y-0.5 hover:bg-brand-hover"
+            >
+              Book a Demo
+            </button>
+          </div>
+        </article>
+
+        <!-- Enterprise Plan -->
+        <article class="relative flex flex-col rounded-[20px] border-[1.5px] border-brand-red bg-white p-8 shadow-[0_14px_34px_rgba(15,23,42,0.08)]">
+          <span class="absolute -top-3 right-6 rounded-full bg-brand-red px-3 py-1 text-[0.78rem] font-bold text-white">
+            Full Catalogue Access
+          </span>
+          <h3 class="mb-2.5 text-[1.35rem] font-extrabold">Enterprise Subscription</h3>
+          <div class="mb-2.5 flex flex-wrap items-baseline gap-2.5">
+            <span class="text-[1.25rem] font-semibold text-slate-400 line-through" aria-label="Regular price">$3,330</span>
+            <span class="text-[2.5rem] font-extrabold tracking-[-0.03em] text-slate-900">$1,999</span>
+            <span class="text-[0.95rem] font-semibold text-slate-600">/ seat / year</span>
+          </div>
+          <div class="mb-4 inline-block w-fit rounded-full border border-rose-200 bg-brand-soft px-3 py-1.5 text-[0.82rem] font-bold text-brand-red">40% savings in comparison to buying courses individually
+          </div>
+          <p class="mb-3.5 text-[0.9rem] font-semibold text-slate-600">Minimum purchase: 20 seats</p>
+
+          <ul class="mb-6 grid gap-2.5 text-[0.93rem]">
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Full access to the entire certification catalogue</span></li>
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Courses with 30 days of hands-on lab access</span></li>
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Certification exam attempts</span></li>
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Life time access to the course material (including updates)</span></li>
+            <li class="flex items-start gap-2"></li>
+          </ul>
+
+          <div class="mb-6 rounded-[8px] bg-[#f4f6fa] p-3.5">
+            <h4 class="mb-2.5 text-[0.82rem] font-bold uppercase tracking-[0.05em] text-slate-600">Included Courses</h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">ACPT</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CRTP</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CESP-ADCS</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CRTE</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CRTM</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CETP</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CARTP</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CARTE</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CAIRTP</span>
+            </div>
+          </div>
+
+          <div class="mt-auto flex flex-col gap-3 sm:flex-row">
+            <button
+              type="button" onclick="selectPlanAndScroll('Business Subscription')"
+              class="flex-1 cursor-pointer rounded-[10px] bg-brand-red px-5 py-3 text-[0.95rem] font-bold text-white transition hover:-translate-y-0.5 hover:bg-brand-hover"
+            >
+              Book a Demo
+            </button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Training Flow -->
+
+  <!-- Expert-Led Training -->
+<section id="training-flow" class="border-t border-slate-200 bg-white py-[76px]">
+  <div class="mx-auto w-[min(1180px,92%)]">
+    <!-- KPMG Executive Stat Callout -->
+    <div class="mb-12 rounded-[20px] border border-slate-200 bg-[#f4f6fa] p-6 sm:p-8">
+      <div class="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+        <div class="max-w-[760px]">
+          <div class="mb-2.5 inline-flex items-center gap-2 rounded-full border border-rose-200 bg-brand-soft px-3 py-1 text-xs font-bold uppercase tracking-wider text-brand-red">
+            KPMG Cyber and Technology Risk Survey
+          </div>
+          <blockquote class="text-lg font-semibold leading-snug text-slate-900 sm:text-xl">
+            &ldquo;Based on insights from 300 US C-suite executives, 65% of executives report an increase in cyberattacks over the past year, but only 14% say their organizations are fully prepared for prolonged cyber disruption.&rdquo;
+          </blockquote>
+        </div>
+
+        <div class="grid shrink-0 grid-cols-2 gap-3 sm:w-[320px]">
+          <div class="rounded-[14px] border border-slate-200 bg-white p-4 text-center shadow-[0_4px_14px_rgba(15,23,42,0.04)]">
+            <div class="text-2xl font-extrabold text-brand-red sm:text-3xl">65%</div>
+            <div class="mt-1 text-xs font-semibold text-slate-600">Reported rise in attacks</div>
+          </div>
+          <div class="rounded-[14px] border border-slate-200 bg-white p-4 text-center shadow-[0_4px_14px_rgba(15,23,42,0.04)]">
+            <div class="text-2xl font-extrabold text-slate-900 sm:text-3xl">14%</div>
+            <div class="mt-1 text-xs font-semibold text-slate-600">Fully prepared for disruption</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Section Heading & Intro -->
+    <div class="mx-auto mb-11 max-w-[720px] text-center">
+      <h2 class="text-[clamp(1.75rem,3vw,2.4rem)] font-extrabold tracking-[-0.025em] text-slate-900">
+        Train Your Security Team for <span class="text-brand-red">Real-World Threats</span>
+      </h2>
+      <p class="mt-3 text-base leading-relaxed text-slate-600"><span style="color: rgb(75, 85, 99); font-family: inter, sans-serif; font-size: 18px;">Learn from red team experts who work on enterprise projects, author of industry-recognized certifications, and have talked and trained students at conferences like BlackHat, BruCON, and DEF CON</span></p>
+    </div>
+
+    <!-- 1. 4 Training USPs (Icon + Heading Only) -->
+    <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <article class="flex flex-col items-center justify-center gap-3.5 rounded-[14px] border border-slate-200 bg-white px-5 py-7 text-center shadow-[0_4px_14px_rgba(15,23,42,0.05)]">
+        <div class="grid h-12 w-12 place-items-center rounded-xl border border-rose-200 bg-brand-soft text-brand-red" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l7 4v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V7l7-4z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+        </div>
+        <h3 class="text-[0.95rem] font-bold leading-snug text-slate-900"><span style="font-weight:normal;" id="docs-internal-guid-7baec99b-7fff-4156-4ee2-e7997129c8df"><span style="font-size: 11pt; font-family: Arial, sans-serif; color: rgb(0, 0, 0); background-color: transparent; font-variant: normal; vertical-align: baseline; white-space: pre-wrap;"><b>Expert-Led Training</b></span></span></h3>
+      </article>
+
+      <article class="flex flex-col items-center justify-center gap-3.5 rounded-[14px] border border-slate-200 bg-white px-5 py-7 text-center shadow-[0_4px_14px_rgba(15,23,42,0.05)]">
+        <div class="grid h-12 w-12 place-items-center rounded-xl border border-rose-200 bg-brand-soft text-brand-red" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+            <path d="M9 3v18M3 9h6M3 15h6"></path>
+          </svg>
+        </div>
+        <h3 class="text-[0.95rem] font-bold leading-snug text-slate-900">Focus on Enterprise Security</h3>
+      </article>
+
+      <article class="flex flex-col items-center justify-center gap-3.5 rounded-[14px] border border-slate-200 bg-white px-5 py-7 text-center shadow-[0_4px_14px_rgba(15,23,42,0.05)]">
+        <div class="grid h-12 w-12 place-items-center rounded-xl border border-rose-200 bg-brand-soft text-brand-red" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+        </div>
+        <h3 class="text-[0.95rem] font-bold leading-snug text-slate-900">In-Person Training</h3>
+      </article>
+
+      <article class="flex flex-col items-center justify-center gap-3.5 rounded-[14px] border border-slate-200 bg-white px-5 py-7 text-center shadow-[0_4px_14px_rgba(15,23,42,0.05)]">
+        <div class="grid h-12 w-12 place-items-center rounded-xl border border-rose-200 bg-brand-soft text-brand-red" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M2 12h20"></path>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+        </div>
+        <h3 class="text-[0.95rem] font-bold leading-snug text-slate-900">Trusted by Security Professionals Worldwise</h3>
+      </article>
+    </div>
+
+    <!-- 2. Expert-Led Training Card -->
+    <div class="mt-8 grid grid-cols-1 items-center overflow-hidden rounded-[20px] border border-slate-200 bg-white shadow-[0_4px_14px_rgba(15,23,42,0.05)] lg:grid-cols-[auto_1fr]">
+      <div class="grid grid-cols-1 gap-4 border-b border-slate-200 p-6 sm:grid-cols-2 lg:border-b-0 lg:border-r">
+        <div class="relative h-[201px] w-full overflow-hidden rounded-[14px] bg-slate-900 sm:w-[230px]">
+          <img
+            src="https://static.wixstatic.com/media/16cdd7_b7a9683368d740068824f2b7161f5627~mv2.avif/v1/fill/w_230,h_201,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/teaching.avif"
+            alt="Instructor-Led Training session in a classroom"
+            class="h-full w-full object-cover"
+            loading="lazy"
+          />
+          <div class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/85 via-slate-950/45 to-transparent px-3 py-2.5 text-center">
+            <span class="text-xs font-bold text-white">Instructor-Led Training</span>
+          </div>
+        </div>
+
+        <div class="relative h-[201px] w-full overflow-hidden rounded-[14px] bg-slate-900 sm:w-[230px]">
+          <img
+            src="https://static.wixstatic.com/media/16cdd7_3f6f8eaafe994d8bbdee1e0c3355198d~mv2.avif/v1/fill/w_230,h_201,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/about.avif"
+            alt="Hands-On Team Sessions with laptops"
+            class="h-full w-full object-cover"
+            loading="lazy"
+          />
+          <div class="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/85 via-slate-950/45 to-transparent px-3 py-2.5 text-center">
+            <span class="text-xs font-bold text-white">Hands-On Team Sessions</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="p-6 sm:p-8 lg:px-10">
+        <h3 class="text-[clamp(1.5rem,2.6vw,2.15rem)] font-extrabold leading-tight tracking-[-0.025em] text-slate-900">
+          Training Led by Experienced Red Team Experts
+        </h3>
+
+        <div class="mt-5 flex flex-wrap gap-3">
+          <div class="inline-flex items-center gap-2.5 rounded-[10px] border border-slate-200 bg-[#f4f6fa] px-4 py-2.5 text-sm font-semibold text-slate-800">
+            <svg class="h-4 w-4 shrink-0 text-brand-red" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <path d="M12 3l7 4v5c0 5-3 8.5-7 10-4-1.5-7-5-7-10V7l7-4z"></path>
+            </svg>
+            <span>On-Demand Training</span>
+          </div>
+
+          <div class="inline-flex items-center gap-2.5 rounded-[10px] border border-slate-200 bg-[#f4f6fa] px-4 py-2.5 text-sm font-semibold text-slate-800">
+            <svg class="h-4 w-4 shrink-0 text-brand-red" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+              <path d="M8 21h8M12 17v4"></path>
+            </svg>
+            <span>Virtual Delivery</span>
+          </div>
+
+          <div class="inline-flex items-center gap-2.5 rounded-[10px] border border-slate-200 bg-[#f4f6fa] px-4 py-2.5 text-sm font-semibold text-slate-800">
+            <svg class="h-4 w-4 shrink-0 text-brand-red" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+              <circle cx="9" cy="7" r="4"></circle>
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+            </svg>
+            <span>Private Team Cohorts</span>
+          </div>
+
+          <div class="inline-flex items-center gap-2.5 rounded-[10px] border border-slate-200 bg-[#f4f6fa] px-4 py-2.5 text-sm font-semibold text-slate-800">
+            <svg class="h-4 w-4 shrink-0 text-brand-red" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+              <path d="M3 21h18"></path>
+              <path d="M5 21V7l7-4 7 4v14"></path>
+              <path d="M9 9h1M14 9h1M9 13h1M14 13h1"></path>
+            </svg>
+            <span>On-Site Training</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. Stats Strip (Plain, unhighlighted) -->
+    <div class="mt-8 grid grid-cols-1 overflow-hidden rounded-[14px] border border-slate-200 bg-transparent sm:grid-cols-2 lg:grid-cols-4">
+      <div class="flex items-center justify-center gap-3 border-b border-slate-200 px-6 py-5 sm:border-r lg:border-b-0">
+        <svg class="h-5 w-5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+          <circle cx="9" cy="7" r="4"></circle>
+          <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+          <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+        </svg>
+        <div class="text-left">
+          <div class="text-xl font-bold leading-tight text-slate-800">50,000+</div>
+          <div class="text-xs text-slate-500">Security Professionals Trained</div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-center gap-3 border-b border-slate-200 px-6 py-5 lg:border-r lg:border-b-0">
+        <svg class="h-5 w-5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"></circle>
+          <path d="M2 12h20"></path>
+          <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+        </svg>
+        <div class="text-left">
+          <div class="text-xl font-bold leading-tight text-slate-800">130+</div>
+          <div class="text-xs text-slate-500">Countries Reached</div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-center gap-3 border-b border-slate-200 px-6 py-5 sm:border-r sm:border-b-0">
+        <svg class="h-5 w-5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="4" y="3" width="16" height="18" rx="2"></rect>
+          <path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"></path>
+        </svg>
+        <div class="text-left">
+          <div class="text-xl font-bold leading-tight text-slate-800">600+</div>
+          <div class="text-xs text-slate-500">Organizations Served</div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-center gap-3 px-6 py-5">
+        <svg class="h-5 w-5 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="9"></circle>
+          <circle cx="12" cy="12" r="3"></circle>
+          <path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path>
+        </svg>
+        <div class="text-left">
+          <div class="text-xl font-bold leading-tight text-slate-800">5,000+</div>
+          <div class="text-xs text-slate-500">Attacks Practised Daily</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <!-- Testimonials -->
+  <section id="testimonials" class="border-t border-slate-200 bg-[#f4f6fa] py-[76px]">
+    <div class="mx-auto w-[min(1180px,92%)]">
+      <div class="mx-auto mb-11 max-w-[680px] text-center">
+        <h2 class="text-[clamp(1.75rem,3vw,2.4rem)] font-extrabold tracking-[-0.025em] text-slate-900">
+          Testimonials
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-3">
+        <article class="flex flex-col justify-between rounded-[14px] border border-slate-200 border-t-4 border-t-brand-red bg-white p-7 shadow-[0_4px_14px_rgba(15,23,42,0.05)] transition hover:-translate-y-0.5 hover:shadow-[0_14px_34px_rgba(15,23,42,0.08)]">
+          <blockquote class="mb-6 text-[0.96rem] leading-relaxed text-slate-700">
+            &ldquo;A huge thanks to Altered Security and Nikhil Mittal for the exceptional quality of the training and the hands-on lab environment.&rdquo;
+          </blockquote>
+          <div class="flex items-center gap-3.5 border-t border-slate-100 pt-4">
+            <img
+              src="https://static.wixstatic.com/media/16cdd7_f84df4d5edf0402197c0133586253475~mv2.jpg/v1/fill/w_66,h_59,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Abutalib%20Zarban.jpg"
+              alt="Halima SAHBOUD"
+              class="h-12 w-12 shrink-0 rounded-full border border-slate-200 object-cover"
+              loading="lazy"
+            />
+            <div>
+              <div class="text-[0.95rem] font-bold text-slate-900">Halima SAHBOUD</div>
+              <div class="text-[0.82rem] text-slate-600">Offensive Security Consultant</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="flex flex-col justify-between rounded-[14px] border border-slate-200 border-t-4 border-t-brand-red bg-white p-7 shadow-[0_4px_14px_rgba(15,23,42,0.05)] transition hover:-translate-y-0.5 hover:shadow-[0_14px_34px_rgba(15,23,42,0.08)]">
+          <blockquote class="mb-6 text-[0.96rem] leading-relaxed text-slate-700">
+            &ldquo;A fantastic course for anyone wanting to get hands on experience with red teaming in Azure. This course is not just aimed at those with red team experience, and is friendly to beginners.&rdquo;
+          </blockquote>
+          <div class="flex items-center gap-3.5 border-t border-slate-100 pt-4">
+            <img
+              src="https://static.wixstatic.com/media/16cdd7_413ec09aa80b41df8605faab2818bc61~mv2.jpg/v1/fill/w_66,h_59,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Abutalib%20Zarban.jpg"
+              alt="Ryan Standbridge"
+              class="h-12 w-12 shrink-0 rounded-full border border-slate-200 object-cover"
+              loading="lazy"
+            />
+            <div>
+              <div class="text-[0.95rem] font-bold text-slate-900">Ryan Standbridge</div>
+              <div class="text-[0.82rem] text-slate-600">Senior Incident Responder</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="flex flex-col justify-between rounded-[14px] border border-slate-200 border-t-4 border-t-brand-red bg-white p-7 shadow-[0_4px_14px_rgba(15,23,42,0.05)] transition hover:-translate-y-0.5 hover:shadow-[0_14px_34px_rgba(15,23,42,0.08)]">
+          <blockquote class="mb-6 text-[0.96rem] leading-relaxed text-slate-700">
+            &ldquo;The course covers a solid range of attack techniques across the Azure stack: initial access, enumeration, privilege escalation, lateral movement across hybrid and cross-tenant environments, persistence, and more.&rdquo;
+          </blockquote>
+          <div class="flex items-center gap-3.5 border-t border-slate-100 pt-4">
+            <img
+              src="https://static.wixstatic.com/media/16cdd7_b6a3a8a59c9a450c8b25482adf99c985~mv2.jpg/v1/fill/w_66,h_59,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/Abutalib%20Zarban.jpg"
+              alt="Aina De Zoysa"
+              class="h-12 w-12 shrink-0 rounded-full border border-slate-200 object-cover"
+              loading="lazy"
+            />
+            <div>
+              <div class="text-[0.95rem] font-bold text-slate-900">Aina De Zoysa</div>
+              <div class="text-[0.82rem] text-slate-600">Offensive Security Analyst</div>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="mt-9 flex flex-col items-center justify-between gap-4 rounded-[14px] border border-slate-200 bg-white px-7 py-6 text-center shadow-[0_4px_14px_rgba(15,23,42,0.04)] sm:flex-row sm:text-left">
+        <div>
+          <h3 class="text-base font-extrabold text-slate-900">Read More</h3>
+          <p class="mt-1 text-sm text-slate-600">
+            Read more feedback and reviews from enterprise security professionals worldwide.
+          </p>
+        </div>
+        <a
+          href="https://www.alteredsecurity.com/testimonials"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex shrink-0 items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-slate-200 bg-white px-5 py-3 text-sm font-bold text-slate-900 transition hover:border-brand-red hover:bg-brand-soft hover:text-brand-red"
+        >
+          View All Testimonials
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+<section id="enquiry" class="border-t border-slate-200 bg-[#f4f6fa] py-[76px]">
+  <div class="mx-auto w-[min(1180px,92%)]">
+    <div class="grid grid-cols-1 items-center gap-8 lg:grid-cols-[1.08fr_1fr] lg:gap-10">
+      <!-- Left Column: Framed Certification Showcase + Trust Summary -->
+      <div class="flex flex-col gap-5">
+        <div class="rounded-[20px] border border-slate-200 bg-white p-6 shadow-[0_4px_14px_rgba(15,23,42,0.05)] sm:p-7">
+          <div class="mb-5 flex items-center justify-between gap-3 border-b border-slate-100 pb-4">
+            <div>
+              <h3 class="mt-0.5 text-base font-extrabold text-slate-900">
+                Hands-On Red Team Certifications</h3>
+            </div>
+            <span class="rounded-full border border-rose-200 bg-brand-soft px-3 py-1 text-[0.72rem] font-bold text-brand-red">
+              Enterprise Labs</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3.5 sm:grid-cols-4">
+            <div class="group flex flex-col items-center justify-between gap-2.5 rounded-[14px] border border-slate-200/80 bg-[#f8fafc] px-3 py-4 text-center transition duration-200 hover:-translate-y-0.5 hover:border-rose-200 hover:bg-white hover:shadow-[0_10px_22px_rgba(15,23,42,0.06)]">
+              <img
+                src="https://static.wixstatic.com/media/16cdd7_1ea2a8145e2b45b2adb2f96383e81b05~mv2.png/v1/fill/w_163,h_224,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/CRTP-Spartan-Helmet.png"
+                alt="CRTP"
+                class="h-24 w-auto object-contain transition duration-200 group-hover:scale-105"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="group flex flex-col items-center justify-between gap-2.5 rounded-[14px] border border-slate-200/80 bg-[#f8fafc] px-3 py-4 text-center transition duration-200 hover:-translate-y-0.5 hover:border-rose-200 hover:bg-white hover:shadow-[0_10px_22px_rgba(15,23,42,0.06)]">
+              <img
+                src="https://static.wixstatic.com/media/16cdd7_1670c18dde9540449c8e2b573a17e00b~mv2.png/v1/fill/w_189,h_223,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/CRTE-Spartan-Helmet.png"
+                alt="CRTE"
+                class="h-24 w-auto object-contain transition duration-200 group-hover:scale-105"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="group flex flex-col items-center justify-between gap-2.5 rounded-[14px] border border-slate-200/80 bg-[#f8fafc] px-3 py-4 text-center transition duration-200 hover:-translate-y-0.5 hover:border-rose-200 hover:bg-white hover:shadow-[0_10px_22px_rgba(15,23,42,0.06)]">
+              <img
+                src="https://static.wixstatic.com/media/16cdd7_0dba7916e3e047f6a6bdfb9697790054~mv2.png/v1/fill/w_218,h_221,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/CETP-Spartan-Helmet.png"
+                alt="CETP"
+                class="h-24 w-auto object-contain transition duration-200 group-hover:scale-105"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="group flex flex-col items-center justify-between gap-2.5 rounded-[14px] border border-slate-200/80 bg-[#f8fafc] px-3 py-4 text-center transition duration-200 hover:-translate-y-0.5 hover:border-rose-200 hover:bg-white hover:shadow-[0_10px_22px_rgba(15,23,42,0.06)]">
+              <img
+                src="https://static.wixstatic.com/media/16cdd7_030d486ed13745b0afb1487c4fb162c9~mv2.png/v1/fill/w_151,h_222,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/CARTP-Spartan-Helmet.png"
+                alt="CARTP"
+                class="h-24 w-auto object-contain transition duration-200 group-hover:scale-105"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 rounded-[16px] border border-slate-200 border-l-4 border-l-brand-red bg-white px-6 py-5 shadow-[0_4px_14px_rgba(15,23,42,0.04)]">
+          <div class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-brand-soft text-sm font-extrabold text-brand-red" aria-hidden="true">
+            ✓
+          </div>
+          <p class="text-sm leading-relaxed text-slate-600">
+            Security professionals from more than 600 organizations including Fortune 1000 enterprises, startups, and government agencies train with Altered Security.
+          </p>
+        </div>
+      </div>
+
+      <!-- Right Column: Enquiry Form -->
+      <div class="rounded-[20px] border border-slate-200 bg-white p-7 shadow-[0_14px_34px_rgba(15,23,42,0.08)] sm:p-8">
+        <div class="mb-6 flex items-center gap-3.5 border-b border-slate-100 pb-4">
+          <div class="grid h-[42px] w-[42px] shrink-0 place-items-center rounded-[10px] border border-rose-200 bg-brand-soft font-extrabold text-brand-red">
+            ✉
+          </div>
+          <h2 class="text-[1.3rem] font-extrabold leading-[1.25] text-slate-900">
+            Get Expert Support for Your Team Training
+          </h2>
+        </div>
+
+        <form id="enquiryForm" class="grid grid-cols-1 gap-3.5 sm:grid-cols-2">
+          <div class="flex flex-col gap-1.5">
+            <label for="fullName" class="text-[0.82rem] font-bold text-slate-800">Full Name</label>
+            <input id="fullName" type="text" placeholder="Full Name" required class="w-full rounded-[9px] border border-slate-300 bg-[#fcfcfd] px-3.5 py-2.5 text-[0.92rem] text-slate-900 outline-none transition focus:border-brand-red focus:bg-white focus:ring-4 focus:ring-brand-red/10" />
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label for="workEmail" class="text-[0.82rem] font-bold text-slate-800">Work Email</label>
+            <input id="workEmail" type="email" placeholder="name@company.com" required class="w-full rounded-[9px] border border-slate-300 bg-[#fcfcfd] px-3.5 py-2.5 text-[0.92rem] text-slate-900 outline-none transition focus:border-brand-red focus:bg-white focus:ring-4 focus:ring-brand-red/10" />
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label for="companyName" class="text-[0.82rem] font-bold text-slate-800">Company Name</label>
+            <input id="companyName" type="text" placeholder="Company Name" required class="w-full rounded-[9px] border border-slate-300 bg-[#fcfcfd] px-3.5 py-2.5 text-[0.92rem] text-slate-900 outline-none transition focus:border-brand-red focus:bg-white focus:ring-4 focus:ring-brand-red/10" />
+          </div>
+          <div class="flex flex-col gap-1.5">
+            <label for="teamSize" class="text-[0.82rem] font-bold text-slate-800">Team Size *</label>
+            <select id="teamSize" required class="w-full rounded-[9px] border border-slate-300 bg-[#fcfcfd] px-3.5 py-2.5 text-[0.92rem] text-slate-900 outline-none transition focus:border-brand-red focus:bg-white focus:ring-4 focus:ring-brand-red/10">
+              <option value="10-19">10–19 seats</option>
+              <option value="20-50" selected>20–50 seats</option>
+              <option value="51-150">51–150 seats</option>
+              <option value="150+">150+ seats</option>
+            </select>
+          </div>
+          <div class="flex flex-col gap-1.5 sm:col-span-2">
+            <label for="planType" class="text-[0.82rem] font-bold text-slate-800">Plan Type *</label>
+            <select id="planType" required class="w-full rounded-[9px] border border-slate-300 bg-[#fcfcfd] px-3.5 py-2.5 text-[0.92rem] text-slate-900 outline-none transition focus:border-brand-red focus:bg-white focus:ring-4 focus:ring-brand-red/10">
+              <option value="Business Subscription">Business Subscription (10+ seats)</option>
+              <option value="Enterprise Subscription" selected>Enterprise Subscription (20+ seats)</option>
+              <option value="Enterprise Team Training">Enterprise Team Training (10+ seats)</option>
+            </select>
+          </div>
+          <div class="flex flex-col gap-1.5 sm:col-span-2">
+            <label for="message" class="text-[0.82rem] font-bold text-slate-800">Requirements / Message</label>
+            <textarea id="message" rows="3" placeholder="" class="w-full rounded-[9px] border border-slate-300 bg-[#fcfcfd] px-3.5 py-2.5 text-[0.92rem] text-slate-900 outline-none transition focus:border-brand-red focus:bg-white focus:ring-4 focus:ring-brand-red/10"></textarea>
+          </div>
+          <div class="pt-1 sm:col-span-2">
+            <button type="submit" class="w-full cursor-pointer rounded-[10px] bg-brand-red px-6 py-3.5 text-[0.95rem] font-bold text-white shadow-sm transition hover:-translate-y-0.5 hover:bg-brand-hover hover:shadow-md">
+              Submit
+            </button>
+            <div id="formStatus" class="mt-3.5 hidden rounded-[10px] border border-emerald-200 bg-emerald-50 px-4 py-2.5 text-[0.88rem] font-semibold text-emerald-800">
+              Thanks! Our enterprise training specialists have received your request.
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+  <!-- Enquiry + Quotes + Logos -->
+
+  <!-- Trusted Stats Strip -->
+
+  <!-- Demo Modal -->
+  <div id="demoModal" role="dialog" aria-modal="true" aria-labelledby="demoTitle" class="fixed inset-0 z-[100] hidden items-center justify-center bg-slate-900/55 p-5">
+    <div class="w-[min(480px,100%)] rounded-[20px] bg-white p-7 shadow-[0_14px_34px_rgba(15,23,42,0.08)]">
+      <div class="mb-3.5 flex items-center justify-between">
+        <h3 id="demoTitle" class="text-[1.25rem] font-extrabold">Book an Enterprise Demo</h3>
+        <button type="button" onclick="closeDemoModal()" class="cursor-pointer border-0 bg-transparent text-[1.4rem] leading-none text-slate-600 hover:text-slate-900">×</button>
+      </div>
+      <p class="mb-4 text-[0.9rem] text-slate-600">
+        Walk through the lab portal, seat management dashboard, and certification bundles with a specialist.
+      </p>
+      <form id="demoForm" class="grid gap-3">
+        <input type="text" placeholder="Your Name" required class="w-full rounded-[8px] border border-slate-300 bg-white px-3.5 py-2.5 text-[0.92rem] text-slate-900 outline-none focus:border-brand-red focus:ring-4 focus:ring-brand-red/10" />
+        <input type="email" placeholder="Work Email" required class="w-full rounded-[8px] border border-slate-300 bg-white px-3.5 py-2.5 text-[0.92rem] text-slate-900 outline-none focus:border-brand-red focus:ring-4 focus:ring-brand-red/10" />
+        <input type="text" id="demoPlan" value="Enterprise Subscription" readonly class="w-full rounded-[8px] border border-slate-300 bg-slate-50 px-3.5 py-2.5 text-[0.92rem] text-slate-900 outline-none" />
+        <button type="submit" class="cursor-pointer rounded-[10px] bg-brand-red px-5 py-3 text-[0.95rem] font-bold text-white transition hover:bg-brand-hover">
+          Confirm Demo Request
+        </button>
+        <div id="demoStatus" class="hidden text-[0.88rem] font-bold text-emerald-800">
+          Demo request scheduled! Check your inbox for calendar details.
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    function openDemoModal(planName = 'Enterprise Subscription') {
+      document.getElementById('demoPlan').value = planName;
+      document.getElementById('demoStatus').classList.add('hidden');
+      const modal = document.getElementById('demoModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+    function closeDemoModal() {
+      const modal = document.getElementById('demoModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+    function selectPlanAndScroll(planName) {
+      const select = document.getElementById('planType');
+      if (select && [...select.options].some((o) => o.value === planName)) {
+        select.value = planName;
+      }
+      const target = document.getElementById('enquiry') || document.getElementById('plans');
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
+    }
+    document.getElementById('enquiryForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('formStatus').classList.remove('hidden');
+    });
+    document.getElementById('demoForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('demoStatus').classList.remove('hidden');
+    });
+    document.getElementById('demoModal').addEventListener('click', (e) => {
+      if (e.target.id === 'demoModal') closeDemoModal();
+    });
+  </script>
+</body>
+</html>
