@@ -3,10 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Enterprise Team Training Enquiry | Altered Security</title>
+  <title>Enterprise Team Training | Altered Security</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              red: '#e11d2e',
+              hover: '#be1222',
+              soft: '#fff1f2',
+            },
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
   <style>
     :root {
       --bg-page: #f4f6fa;
@@ -37,19 +56,21 @@
 
     body {
       margin: 0;
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 24px;
       background-color: var(--bg-page);
       color: var(--text-primary);
       font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       -webkit-font-smoothing: antialiased;
     }
 
+    /* Enquiry Section Styles */
+    .enquiry-section {
+      padding: 64px 24px;
+    }
+
     .enquiry-card {
       width: 100%;
       max-width: 600px;
+      margin: 0 auto;
       border-radius: 20px;
       border: 1px solid var(--border-card);
       background-color: var(--bg-card);
@@ -191,69 +212,195 @@
   </style>
 </head>
 <body>
-  <div class="enquiry-card">
-    <div class="enquiry-header">
-      <div class="enquiry-icon" aria-hidden="true">✉</div>
-      <h2 class="enquiry-title">Get Expert Support for Your Team</h2>
+  
+
+<!-- Section 2: Plans & Pricing -->
+  <section id="plans" class="py-[76px]">
+    <div class="mx-auto w-[min(1180px,92%)]">
+      <div class="mx-auto mb-11 max-w-[680px] text-center">
+        <h2 class="mb-2.5 text-[clamp(1.75rem,3vw,2.4rem)] font-extrabold tracking-[-0.025em]">Plans &amp; Pricing</h2>
+        <p class="text-slate-600">An annual subscription exclusively for enterprise team training</p>
+      </div>
+
+      <div class="grid grid-cols-1 items-stretch gap-7 lg:grid-cols-2">
+        <!-- Business Plan -->
+        <article class="relative flex flex-col rounded-[20px] border-[1.5px] border-slate-200 bg-white p-8 shadow-[0_4px_14px_rgba(15,23,42,0.05)]">
+          <h3 class="mb-2.5 text-[1.35rem] font-extrabold">Business Subscription</h3>
+          <div class="mb-2.5 flex flex-wrap items-baseline gap-2.5">
+            <span class="text-[1.25rem] font-semibold text-slate-400 line-through" aria-label="Regular price">$2,285</span>
+            <span class="text-[2.5rem] font-extrabold tracking-[-0.03em] text-slate-900">$1,599</span>
+            <span class="text-[0.95rem] font-semibold text-slate-600">/ seat / year</span>
+          </div>
+          <div class="mb-4 inline-block w-fit rounded-full border border-rose-200 bg-brand-soft px-3 py-1.5 text-[0.82rem] font-bold text-brand-red">
+            30% savings in comparison to buying courses individually
+          </div>
+          <p class="mb-3.5 text-[0.9rem] font-semibold text-slate-600">Minimum purchase: 10 seats</p>
+
+          <ul class="mb-6 grid gap-2.5 text-[0.93rem]">
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Access to any 5 courses from the full catalogue</span></li>
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Courses with 30 days of hands-on lab access</span></li>
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Certification exam attempts</span></li>
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Life time access to the course material (including updates)</span></li>
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Track progress of your team, validate credentials and certifications</span></li>
+          </ul>
+
+          <div class="mb-6 rounded-[8px] bg-[#f4f6fa] p-3.5">
+            <h4 class="mb-2.5 text-[0.82rem] font-bold uppercase tracking-[0.05em] text-slate-600">Available Courses</h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">ACPT</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CRTP</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CESP-ADCS</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CRTE</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CRTM</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CETP</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CARTP</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CARTE</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CAIRTP</span>
+            </div>
+          </div>
+
+          <div class="mt-auto">
+            <button
+              type="button"
+              onclick="selectPlanAndScroll('Business Subscription')"
+              class="w-full cursor-pointer rounded-[10px] bg-brand-red px-5 py-3 text-[0.95rem] font-bold text-white transition hover:-translate-y-0.5 hover:bg-brand-hover"
+            >
+              Request Quote
+            </button>
+          </div>
+        </article>
+
+        <!-- Enterprise Plan -->
+        <article class="relative flex flex-col rounded-[20px] border-[1.5px] border-brand-red bg-white p-8 shadow-[0_14px_34px_rgba(15,23,42,0.08)]">
+          <h3 class="mb-2.5 text-[1.35rem] font-extrabold">Enterprise Subscription</h3>
+          <div class="mb-2.5 flex flex-wrap items-baseline gap-2.5">
+            <span class="text-[1.25rem] font-semibold text-slate-400 line-through" aria-label="Regular price">$3,330</span>
+            <span class="text-[2.5rem] font-extrabold tracking-[-0.03em] text-slate-900">$1,999</span>
+            <span class="text-[0.95rem] font-semibold text-slate-600">/ seat / year</span>
+          </div>
+          <div class="mb-4 inline-block w-fit rounded-full border border-rose-200 bg-brand-soft px-3 py-1.5 text-[0.82rem] font-bold text-brand-red">
+            40% savings in comparison to buying courses individually
+          </div>
+          <p class="mb-3.5 text-[0.9rem] font-semibold text-slate-600">Minimum purchase: 20 seats</p>
+
+          <ul class="mb-6 grid gap-2.5 text-[0.93rem]">
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Access to the full catalogue</span></li>
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Courses with 30 days of hands-on lab access</span></li>
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Certification exam attempts</span></li>
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Life time access to the course material (including updates)</span></li>
+            <li class="flex items-start gap-2"><span class="font-extrabold text-brand-red">✓</span><span>Track progress of your team, validate credentials and certifications</span></li>
+          </ul>
+
+          <div class="mb-6 rounded-[8px] bg-[#f4f6fa] p-3.5">
+            <h4 class="mb-2.5 text-[0.82rem] font-bold uppercase tracking-[0.05em] text-slate-600">Included Courses</h4>
+            <div class="flex flex-wrap gap-2">
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">ACPT</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CRTP</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CESP-ADCS</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CRTE</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CRTM</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CETP</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CARTP</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CARTE</span>
+              <span class="rounded-[6px] border border-slate-200 bg-white px-2.5 py-1 text-[0.8rem] font-bold">CAIRTP</span>
+            </div>
+          </div>
+
+          <div class="mt-auto">
+            <button
+              type="button"
+              onclick="selectPlanAndScroll('Enterprise Subscription')"
+              class="w-full cursor-pointer rounded-[10px] bg-brand-red px-5 py-3 text-[0.95rem] font-bold text-white transition hover:-translate-y-0.5 hover:bg-brand-hover"
+            >
+              Request Quote
+            </button>
+          </div>
+        </article>
+      </div>
     </div>
-
-    <form id="enquiryForm" class="enquiry-form">
-      <div class="field">
-        <label for="fullName">Full Name</label>
-        <input id="fullName" type="text" placeholder="Full Name" required />
+  </section>
+  
+<!-- Section 1: Enquiry Form -->
+  <section id="enquiry" class="enquiry-section">
+    <div class="enquiry-card">
+      <div class="enquiry-header">
+        <div class="enquiry-icon" aria-hidden="true">✉</div>
+        <h2 class="enquiry-title">Get Expert Support for Your Team</h2>
       </div>
 
-      <div class="field">
-        <label for="workEmail">Work Email</label>
-        <input id="workEmail" type="email" placeholder="name@company.com" required />
-      </div>
-
-      <div class="field">
-        <label for="companyName">Company Name</label>
-        <input id="companyName" type="text" placeholder="Company Name" required />
-      </div>
-
-      <div class="field">
-        <label for="teamSize">Team Size *</label>
-        <select id="teamSize" required>
-          <option value="10-19">1–10 seats</option>
-          <option value="10-19">11–20 seats</option>
-          <option value="20-50" selected>20+ seats</option>         
-        </select>
-      </div>
-
-      <div class="field field-span-2">
-        <label for="lookingFor">What are you looking for? *</label>
-        <select id="lookingFor" name="lookingFor" required>
-          <option value="" disabled selected>Select an option</option>
-          <option value="Business Subscription">Business Plan Subscription</option>
-          <option value="Enterprise Subscription">Enterprise Plan Subscription</option>      
-          <option value="Subscription Plan & Pricing Info">Subscription Plan &amp; Pricing Info</option>
-          <option value="Custom Enterprise Course">Custom Enterprise Course</option>
-         <option value="Custom Enterprise Course">Team Training & Certifications</option>
-          <option value="Other / General Inquiry">Other / General Inquiry</option>
-        </select>
-      </div>
-
-      <div class="field field-span-2">
-        <label for="message">Requirements / Message</label>
-        <textarea id="message" rows="3" placeholder=""></textarea>
-      </div>
-
-      <div class="submit-wrap field-span-2">
-        <button type="submit" class="submit-btn">Submit</button>
-        <div id="formStatus" class="form-status hidden">
-          Thanks! Our enterprise training specialists have received your request.
+      <form id="enquiryForm" class="enquiry-form">
+        <div class="field">
+          <label for="fullName">Full Name</label>
+          <input id="fullName" type="text" placeholder="Full Name" required />
         </div>
-      </div>
-    </form>
-  </div>
 
+        <div class="field">
+          <label for="workEmail">Work Email</label>
+          <input id="workEmail" type="email" placeholder="name@company.com" required />
+        </div>
+
+        <div class="field">
+          <label for="companyName">Company Name</label>
+          <input id="companyName" type="text" placeholder="Company Name" required />
+        </div>
+
+        <div class="field">
+          <label for="teamSize">Team Size *</label>
+          <select id="teamSize" required>
+            <option value="1-10">1–10 seats</option>
+            <option value="11-20">11–20 seats</option>
+            <option value="20+" selected>20+ seats</option>
+          </select>
+        </div>
+
+        <div class="field field-span-2">
+          <label for="lookingFor">What are you looking for? *</label>
+          <select id="lookingFor" name="lookingFor" required>
+            <option value="" disabled selected>Select an option</option>
+            <option value="Business Subscription">Business Plan Subscription</option>
+            <option value="Enterprise Subscription">Enterprise Plan Subscription</option>
+            <option value="Subscription Plan & Pricing Info">Subscription Plan &amp; Pricing Info</option>
+            <option value="Custom Enterprise Course">Custom Enterprise Course</option>
+            <option value="Team Training & Certifications">Team Training &amp; Certifications</option>
+            <option value="Other / General Inquiry">Other / General Inquiry</option>
+          </select>
+        </div>
+
+        <div class="field field-span-2">
+          <label for="message">Requirements / Message</label>
+          <textarea id="message" rows="3" placeholder=""></textarea>
+        </div>
+
+        <div class="submit-wrap field-span-2">
+          <button type="submit" class="submit-btn">Submit</button>
+          <div id="formStatus" class="form-status hidden">
+            Thanks! Our enterprise training specialists have received your request.
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
   <script>
     document.getElementById('enquiryForm').addEventListener('submit', function (e) {
       e.preventDefault();
       document.getElementById('formStatus').classList.remove('hidden');
     });
+
+    function selectPlanAndScroll(planValue) {
+      const select = document.getElementById('lookingFor');
+      if (select) {
+        select.value = planValue;
+      }
+      document.getElementById('enquiry').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function openDemoModal(planName) {
+      selectPlanAndScroll(planName);
+      const msg = document.getElementById('message');
+      if (msg && !msg.value.trim()) {
+        msg.value = `Interested in a demo for ${planName}.`;
+      }
+    }
   </script>
 </body>
 </html>
